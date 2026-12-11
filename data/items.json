@@ -1755,6 +1755,28 @@
    "title": "Опен-колл выставки «Фабрика счастья» в Боровске",
    "who": "художники"
   },
+  "https://ewert.ru/competitions/open-koll-vystavki-i-publichnoj-programmy-hrupkij-vek": {
+   "apply_url": "https://ewert.ru/competitions/open-koll-vystavki-i-publichnoj-programmy-hrupkij-vek/",
+   "city": "Москва",
+   "contact": "",
+   "country": "Россия",
+   "country_code": "RU",
+   "deadline": "2027-02-28",
+   "first_seen": "2026-12-11",
+   "org": "Галерея «Открытый клуб»",
+   "period": "23 апреля — 11 мая 2027",
+   "provides": "выставка, каталог",
+   "region": "Россия и СНГ",
+   "ru_access": "открыт",
+   "ru_note": "российская галерея, доставка за счёт автора",
+   "source": "ewert.ru",
+   "source_url": "https://ewert.ru/competitions/open-koll-vystavki-i-publichnoj-programmy-hrupkij-vek/",
+   "summary": "Галерея «Открытый клуб» собирает работы размером до 50 см и предложения для параллельной программы. Участие бесплатное, доставку оплачивает автор, участники получают каталог. Выставка пройдёт 23 апреля — 11 мая 2027 года.",
+   "techniques": "живопись, графика, скульптура, ДПИ, фотография",
+   "theme": "Хрупкость привычек, отношений и памяти",
+   "title": "Опен-колл выставки и публичной программы «Хрупкий век»",
+   "who": "художники"
+  },
   "https://ewert.ru/competitions/open-koll-vystavochnoj-programmy-muzeya-nonkonformistskogo-iskusstva-2027": {
    "apply_url": "https://ewert.ru/competitions/open-koll-vystavochnoj-programmy-muzeya-nonkonformistskogo-iskusstva-2027/",
    "city": "Санкт-Петербург",
@@ -2380,7 +2402,34 @@
    "title": "Open call «Что за дверью?»",
    "who": "цифровые художники"
   },
+  "https://instagram.com/p/DgoGglog57k": {
+   "apply_url": "https://www.instagram.com/p/DgoGglog57k/",
+   "city": "Санкт-Петербург",
+   "contact": "",
+   "country": "Россия",
+   "country_code": "RU",
+   "deadline": "2026-12-25",
+   "first_seen": "2026-12-11",
+   "org": "Медиа «Скол» × «Мануфактура 10/12»",
+   "period": "февраль 2027",
+   "provides": "участие в выставке",
+   "region": "Россия и СНГ",
+   "ru_access": "открыт",
+   "ru_note": "российский организатор",
+   "source": "t.me/gdeart",
+   "source_url": "https://t.me/gdeart/1858",
+   "summary": "Групповая выставка в феврале 2027 года в Санкт-Петербурге. Принимаются работы о знакомых элементах городской среды, быта и культуры. Отобранные авторы участвуют в экспозиции.",
+   "techniques": "без ограничений по медиуму",
+   "theme": "Субъективное восприятие города через личный опыт",
+   "title": "Опен-колл групповой выставки «Оно тебя не обидит»",
+   "who": "художники"
+  },
   "https://kapustacor.ru/": {
+   "aliases": [
+    "https://ewert.ru/competitions/open-koll-galerei-kapustacor-posle-temnoty/",
+    "https://kapustacor.ru/",
+    "https://t.me/gdeart/1850"
+   ],
    "apply_url": "https://kapustacor.ru/",
    "city": "Новосибирск",
    "contact": "",
@@ -2388,19 +2437,23 @@
    "country_code": "RU",
    "deadline": "2027-01-15",
    "first_seen": "2026-11-28",
-   "org": "KAPUSTACOR",
+   "org": "Галерея KAPUSTACOR",
    "period": "",
-   "provides": "",
+   "provides": "выставка",
    "region": "Россия и СНГ",
    "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1850",
-   "summary": "Опен-колл галереи KAPUSTACOR в Новосибирске на проект «После темноты» — исследование света как символа жизни, тепла и человеческого присутствия. Принимаются работы, осмысляющие опыт темноты и возвращения света. Приём заявок до 15 января 2027 года.",
-   "techniques": "",
-   "theme": "Свет как символ жизни, тепла и человеческого присутствия после темноты",
-   "title": "После темноты",
-   "who": "Художники"
+   "ru_note": "российская галерея, заявка онлайн",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/open-koll-galerei-kapustacor-posle-temnoty/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "Новосибирская галерея собирает выставку о свете, близости и опыте преодоления. Принимаются существующие и новые работы в широком спектре медиумов. Отобранные авторы участвуют в выставке.",
+   "techniques": "живопись, графика, фотография, скульптура, объекты, инсталляция, видеоарт, текстиль",
+   "theme": "Свет как переживание близости и защищённости",
+   "title": "Опен-колл галереи KAPUSTACOR «После темноты»",
+   "who": "художники, скульпторы, фотографы, видеохудожники"
   },
   "https://khmessen.no/how-to-apply": {
    "aliases": [
@@ -2433,6 +2486,11 @@
    "who": "художники всех дисциплин, без ограничений по гражданству"
   },
   "https://kholmy.vzmoscow.ru/opencall": {
+   "aliases": [
+    "https://ewert.ru/competitions/open-koll-vystavki-ya-robot/",
+    "https://kholmy.vzmoscow.ru/opencall",
+    "https://t.me/gdeart/1854"
+   ],
    "apply_url": "https://kholmy.vzmoscow.ru/opencall",
    "city": "Москва",
    "contact": "",
@@ -2440,19 +2498,23 @@
    "country_code": "RU",
    "deadline": "2027-01-24",
    "first_seen": "2026-12-05",
-   "org": "Галерея Краснохолмская",
-   "period": "",
-   "provides": "Участие в выставке",
+   "org": "Галерея «Краснохолмская»",
+   "period": "весна 2027",
+   "provides": "выставка",
    "region": "Россия и СНГ",
    "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1854",
-   "summary": "Галерея Краснохолмская объявляет опен-колл к выставочному проекту «Я — Робот», посвящённому образу робота: от чертежей Леонардо и «Франкенштейна» до современных гуманоидов. Художники могут подать работы для участия в выставке в Москве.",
-   "techniques": "Без ограничений по медиуму",
-   "theme": "Образ робота в культуре и современности",
-   "title": "Я — Робот",
-   "who": "Художники"
+   "ru_note": "российская галерея, заявка онлайн",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/open-koll-vystavki-ya-robot/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "Галерея «Краснохолмская» собирает работы о взаимоотношениях человека и машин для выставки весной 2027 года. Принимаются живопись, графика, скульптура, инсталляции и другие форматы. Отобранные работы покажут на выставке.",
+   "techniques": "живопись, графика, скульптура, объекты, инсталляции, видео, принты, звук",
+   "theme": "Человек и технологии, граница живого и искусственного",
+   "title": "Опен-колл выставки «Я — Робот»",
+   "who": "художники"
   },
   "https://maxart-residence.tilda.ws/": {
    "aliases": [
@@ -2742,26 +2804,35 @@
    "who": "Художники"
   },
   "https://polart.tilda.ws/": {
+   "aliases": [
+    "https://ewert.ru/competitions/polyarnaya-art-rezidencziya-polart-nabor-2027/",
+    "https://polart.tilda.ws/",
+    "https://t.me/gdeart/1846"
+   ],
    "apply_url": "https://polart.tilda.ws/",
    "city": "Норильск",
-   "contact": "",
+   "contact": "polartresidence@gmail.com",
    "country": "Россия",
    "country_code": "RU",
    "deadline": "2027-01-15",
    "first_seen": "2026-11-24",
    "org": "Музей Норильска",
-   "period": "",
-   "provides": "Резиденция",
+   "period": "февраль–декабрь 2027",
+   "provides": "грант до 150 000 ₽, проживание, студия, продакшн-бюджет",
    "region": "Россия и СНГ",
    "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1846",
-   "summary": "Программа поддержки современного искусства музейно-выставочного комплекса «Музей Норильска». Отбор художников и кураторов проходит по открытому конкурсу раз в год, для местных авторов есть специальная программа поддержки.",
-   "techniques": "Без ограничений по медиуму",
-   "theme": "Современное искусство в Арктике",
-   "title": "Полярная арт-резиденция PolArt",
-   "who": "Художники и кураторы"
+   "ru_note": "только для российских авторов",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/polyarnaya-art-rezidencziya-polart-nabor-2027/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "Резиденция PolArt при Музее Норильска отбирает российских художников и кураторов на сезон февраль–декабрь 2027. Грант до 150 000 ₽ включает гонорар, материалы и компенсацию перелёта, предоставляется студия-мастерская. Заявка с портфолио и мотивационным письмом отправляется по почте.",
+   "techniques": "современное искусство, без ограничений",
+   "theme": "Проекты в контексте Норильска",
+   "title": "Полярная арт-резиденция PolArt — набор 2027",
+   "who": "российские художники и кураторы"
   },
   "https://pro-peredelkino.org/": {
    "aliases": [
@@ -5907,6 +5978,28 @@
    "title": "Creekside Arts Spring 2027 Residency Program",
    "who": "Художники"
   },
+  "https://resartis.org/open-call/cruce-open-call-2027": {
+   "apply_url": "https://resartis.org/open-call/cruce-open-call-2027/",
+   "city": "Мадрид",
+   "contact": "",
+   "country": "Испания",
+   "country_code": "ES",
+   "deadline": "2027-01-31",
+   "first_seen": "2026-12-11",
+   "org": "Cruce",
+   "period": "2027",
+   "provides": "Пространство для показа и работы",
+   "region": "Европа",
+   "ru_access": "с оговорками",
+   "ru_note": "нужна поездка в Испанию",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/cruce-open-call-2027/",
+   "summary": "Независимое пространство Cruce в Мадриде объявляет открытый приём проектов на программу 2027 года. Подаются художественные проекты для показа и разработки в пространстве.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Художественные проекты и резиденция",
+   "title": "Cruce / Open Call 2027",
+   "who": "Художники всех дисциплин"
+  },
   "https://resartis.org/open-call/cruce-residency-space-for-transformation": {
    "apply_url": "https://resartis.org/open-call/cruce-residency-space-for-transformation/",
    "city": "Мадрид",
@@ -8274,6 +8367,28 @@
    "techniques": "Без ограничений по медиуму",
    "theme": "Резиденция для художников всех дисциплин",
    "title": "MacDowell Call for Applications: Spring/Summer 2027",
+   "who": "Художники всех дисциплин"
+  },
+  "https://resartis.org/open-call/macdowell-fall-2027-winter-2028": {
+   "apply_url": "https://resartis.org/open-call/macdowell-fall-2027-winter-2028/",
+   "city": "Питерборо",
+   "contact": "",
+   "country": "США",
+   "country_code": "US",
+   "deadline": "2027-02-10",
+   "first_seen": "2026-12-11",
+   "org": "MacDowell",
+   "period": "осень 2027 — зима 2028",
+   "provides": "Студия, проживание, питание",
+   "region": "Северная Америка",
+   "ru_access": "с оговорками",
+   "ru_note": "нужна виза и поездка в США",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/macdowell-fall-2027-winter-2028/",
+   "summary": "MacDowell открывает приём заявок на резиденцию сезона осень 2027 — зима 2028. Резиденция предоставляет художникам студию, проживание и питание для работы над собственным проектом.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Междисциплинарная творческая резиденция",
+   "title": "MacDowell: резиденция Fall 2027 / Winter 2028",
    "who": "Художники всех дисциплин"
   },
   "https://resartis.org/open-call/march-2027-arraiolos-portugal": {
@@ -12177,6 +12292,28 @@
    "title": "Titanik A.i.R. 2027",
    "who": "художники"
   },
+  "https://resartis.org/open-call/transdocumentar-call-for-creating-and-researching-at-the-arxiu-comarcal-de-lurgell-2027": {
+   "apply_url": "https://resartis.org/open-call/transdocumentar-call-for-creating-and-researching-at-the-arxiu-comarcal-de-lurgell-2027/",
+   "city": "Таррега",
+   "contact": "",
+   "country": "Испания",
+   "country_code": "ES",
+   "deadline": "2027-01-31",
+   "first_seen": "2026-12-11",
+   "org": "Arxiu Comarcal de l'Urgell",
+   "period": "2027",
+   "provides": "Грант на создание проекта, доступ к архиву",
+   "region": "Европа",
+   "ru_access": "с оговорками",
+   "ru_note": "нужна работа на месте в Каталонии",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/transdocumentar-call-for-creating-and-researching-at-the-arxiu-comarcal-de-lurgell-2027/",
+   "summary": "Открытый конкурс на создание и исследование в архиве Arxiu Comarcal de l'Urgell. Художник работает с архивными документами и создаёт на их основе проект.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Художественное исследование архивных материалов",
+   "title": "TRANSDOCUMENTAR 2027",
+   "who": "Художники и исследователи"
+  },
   "https://resartis.org/open-call/tropical-art-retreat-open-call": {
    "apply_url": "https://resartis.org/open-call/tropical-art-retreat-open-call/",
    "city": "",
@@ -13123,6 +13260,11 @@
    "who": "российские художники, способные вести проект самостоятельно"
   },
   "https://scancommunity.ru/awards": {
+   "aliases": [
+    "https://ewert.ru/competitions/premiya-skan-v-oblasti-sovremennogo-iskusstva/",
+    "https://scancommunity.ru/awards",
+    "https://t.me/gdeart/1853"
+   ],
    "apply_url": "https://scancommunity.ru/awards",
    "city": "",
    "contact": "",
@@ -13131,13 +13273,17 @@
    "deadline": "2027-02-15",
    "first_seen": "2026-12-03",
    "org": "Премия СКАН",
-   "period": "",
+   "period": "работы 2025–2026 годов",
    "provides": "Премия",
    "region": "Россия и СНГ",
    "ru_access": "с оговорками",
    "ru_note": "только авторы из Урала, Сибири и Дальнего Востока",
-   "source": "t.me/gdeart",
+   "source": "ewert.ru + t.me/gdeart",
    "source_url": "https://t.me/gdeart/1853",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
    "summary": "Премия присуждается за оригинальные авторские произведения и проекты в области современного искусства художникам, кураторам и институциям с Урала, Сибири и Дальнего Востока. Рассматриваются работы, созданные в 2025–2026 годах и ранее не подававшиеся на премию.",
    "techniques": "Современное искусство без ограничений по медиуму",
    "theme": "Современное искусство Урала, Сибири и Дальнего Востока",
@@ -13307,26 +13453,34 @@
    "who": "Художники, перформеры, актёры, танцоры и другие креаторы Екатеринбурга"
   },
   "https://t.me/gdeart/1844": {
+   "aliases": [
+    "https://ewert.ru/competitions/konkurs-vystavochnyh-proektov-mczsi-2027/",
+    "https://t.me/gdeart/1844"
+   ],
    "apply_url": "https://t.me/gdeart/1844",
    "city": "Ульяновск",
    "contact": "",
    "country": "Россия",
    "country_code": "RU",
-   "deadline": "2027-01-15",
+   "deadline": "2027-01-14",
    "first_seen": "2026-11-20",
    "org": "Молодёжный центр современного искусства",
    "period": "2027",
-   "provides": "Реализация выставочного проекта",
+   "provides": "выставка",
    "region": "Россия и СНГ",
    "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1844",
-   "summary": "МЦСИ в Ульяновске принимает заявки от художников, кураторов и творческих команд на выставочную программу 2027 года. Три трека участия: индивидуальный, кураторский и специальный. Отобранные проекты будут реализованы в выставочном пространстве центра.",
-   "techniques": "Без ограничений по медиуму",
-   "theme": "Выставочные проекты на сезон 2027",
+   "ru_note": "российский организатор, участие бесплатное",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/konkurs-vystavochnyh-proektov-mczsi-2027/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "МЦСИ Ульяновска собирает выставочные проекты на 2027 год по индивидуальному, кураторскому и специальному трекам. Нужны CV, портфолио, описание концепции и смета. Отобранные проекты войдут в выставочную программу центра.",
+   "techniques": "без ограничений по медиуму: фотография, скульптура, видеоарт, инсталляция, перформанс",
+   "theme": "Выставочная программа 2027 года",
    "title": "Конкурс выставочных проектов МЦСИ — 2027",
-   "who": "Художники, кураторы, творческие команды"
+   "who": "художники, кураторы, исследователи, объединения"
   },
   "https://therails.cc/threadresidence": {
    "aliases": [
@@ -13516,26 +13670,35 @@
    "who": "профессиональные художники, студенты, независимые авторы без возрастных ограничений"
   },
   "https://vk.ru/wall-10343855_16360": {
+   "aliases": [
+    "https://ewert.ru/competitions/open-koll-vystavki-domostroj-2-0/",
+    "https://t.me/gdeart/1847",
+    "https://vk.ru/wall-10343855_16360"
+   ],
    "apply_url": "https://vk.ru/wall-10343855_16360",
    "city": "Краснодар",
-   "contact": "",
+   "contact": "expo@kxmuseum.ru",
    "country": "Россия",
    "country_code": "RU",
    "deadline": "2026-12-13",
    "first_seen": "2026-11-25",
-   "org": "Художественный музей имени Ф.А. Коваленко",
-   "period": "",
-   "provides": "Участие в выставочном проекте музея",
+   "org": "Краснодарский художественный музей имени Ф. А. Коваленко",
+   "period": "17 декабря — 30 января",
+   "provides": "участие в выставке",
    "region": "Россия и СНГ",
    "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1847",
-   "summary": "Краснодарский художественный музей имени Коваленко принимает заявки на проект «Домострой 2.0». Интересуют работы о доме и укладе будущего, а также о цифровых альбомах как новой форме хранения памяти и идентичности.",
-   "techniques": "Без ограничений по медиуму",
-   "theme": "Переосмысление идеи дома и бытового уклада в перспективе будущего",
-   "title": "Домострой 2.0",
-   "who": "Художники"
+   "ru_note": "российский музей, заявка по почте",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/open-koll-vystavki-domostroj-2-0/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "Музей имени Коваленко собирает выставку о доме и повседневном укладе, включая сюжет цифровых альбомов и семейной памяти. Нужно прислать фото работ, описание связи с темой до 300 слов и био. Участие бесплатное, доставка за счёт автора.",
+   "techniques": "без ограничений по медиуму",
+   "theme": "Дом, быт и цифровая память",
+   "title": "Опен-колл выставки «Домострой 2.0»",
+   "who": "художники"
   },
   "https://vk.ru/wall-213554013_3281": {
    "apply_url": "https://vk.ru/wall-213554013_3281",
@@ -14222,6 +14385,11 @@
    "who": "Кураторы, художники, исследователи из Башкортостана, Татарстана, Чувашии, Удмуртии, Марий-Эл, Пермского края, Самарской, Челябинской, Оренбургской областей"
   },
   "https://zaman.museum/stoyanka2027": {
+   "aliases": [
+    "https://ewert.ru/competitions/art-rezidencziya-stoyanka-v-sele-stepnoe/",
+    "https://t.me/gdeart/1857",
+    "https://zaman.museum/stoyanka2027"
+   ],
    "apply_url": "https://zaman.museum/stoyanka2027",
    "city": "село Степное, Челябинская область",
    "contact": "",
@@ -14230,18 +14398,22 @@
    "deadline": "2027-01-31",
    "first_seen": "2026-12-10",
    "org": "ZAMAN MUSEUM",
-   "period": "",
-   "provides": "Участие в резиденции и программе биеннале",
+   "period": "12 июня — 10 июля 2027",
+   "provides": "гонорар, бюджет на материалы, проезд, проживание, выставка",
    "region": "Россия и СНГ",
-   "ru_access": "открыт",
-   "ru_note": "российский организатор",
-   "source": "t.me/gdeart",
-   "source_url": "https://t.me/gdeart/1857",
-   "summary": "ZAMAN MUSEUM принимает заявки на кочевую исследовательскую резиденцию «Стоянка», которая в новом сезоне пройдёт в селе Степное Челябинской области в рамках Степной биеннале. Резиденция не привязана к одному месту и ищет новые нарративы территорий.",
-   "techniques": "Без ограничений по медиуму",
-   "theme": "Кочевничество как исследовательская практика",
-   "title": "Арт-резиденция «Стоянка»",
-   "who": "Художники и исследователи"
+   "ru_access": "с оговорками",
+   "ru_note": "только авторы из перечисленных регионов РФ",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/art-rezidencziya-stoyanka-v-sele-stepnoe/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "ZAMAN MUSEUM отберёт восемь художников из ряда регионов Поволжья и Урала на 29-дневную резиденцию в июне–июле 2027 года. Предусмотрены гонорар 15 000 ₽, 30 000 ₽ на материалы и 15 000 ₽ на проезд, проживание в палатках. Работы покажут на Степной биеннале и в музее в Уфе.",
+   "techniques": "визуальное искусство, архитектура, звук, видео, перформанс, танец",
+   "theme": "Междисциплинарные проекты, связанные с местом",
+   "title": "Арт-резиденция «Стоянка» в селе Степное",
+   "who": "российские художники старше 18 лет из указанных регионов"
   },
   "https://zaraysk-art.ru/": {
    "aliases": [
@@ -14283,6 +14455,7 @@
   "https://artdeadline.com/ops/articles-for-artists/": "нет приёма заявок",
   "https://artdeadline.com/ops/artlink/": "недоступно из России",
   "https://artdeadline.com/ops/artlnk/": "недоступно из России",
+  "https://artdeadline.com/ops/artparty/": "недоступно из России",
   "https://artdeadline.com/ops/belfast-photo-festival/": "медиум исключён",
   "https://artdeadline.com/ops/black-box/": "медиум исключён",
   "https://artdeadline.com/ops/black-eyes/": "медиум исключён",
@@ -14310,6 +14483,7 @@
   "https://artdeadline.com/ops/nyc4pa-2/": "медиум исключён",
   "https://artdeadline.com/ops/palm-park/": "недоступно из России",
   "https://artdeadline.com/ops/pelham-art-center/": "недоступно из России",
+  "https://artdeadline.com/ops/perspective-gallery/": "медиум исключён",
   "https://artdeadline.com/ops/photoplace-gallery/": "медиум исключён",
   "https://artdeadline.com/ops/pollock-krasner-foundation/": "недоступно из России",
   "https://artdeadline.com/ops/render-network/": "медиум исключён",
@@ -14325,13 +14499,24 @@
   "https://artdeadline.com/ops/wmg/": "недоступно из России",
   "https://artdeadline.com/ops/yavapai/": "недоступно из России",
   "https://ewert.ru/competitions/festival-czifrovogo-kino-glitch/": "медиум исключён",
+  "https://ewert.ru/competitions/festival-videoarta-svoevremennost/": "медиум исключён",
+  "https://ewert.ru/competitions/fotokonkurs-argus-2026-fotografiya-sredi-iskusstv/": "медиум исключён",
+  "https://ewert.ru/competitions/grantovye-mesta-laboratorii-sovremennoj-fotografii-nizina/": "медиум исключён",
   "https://ewert.ru/competitions/individualnaya-rezidencziya-v-dome-tvorchestva-peredelkino-osen-2026-pervyj-potok/": "медиум исключён",
+  "https://ewert.ru/competitions/issledovatelskaya-rezidencziya-czsi-siyanie/": "медиум исключён",
   "https://ewert.ru/competitions/izdatelskij-konkurs-garazh-txt-2026/": "медиум исключён",
   "https://ewert.ru/competitions/konferencziya-turchinskie-sessii-v-mmoma/": "не про искусство",
+  "https://ewert.ru/competitions/konkurs-avtorskoj-animaczii-aanimacziya-2h2/": "медиум исключён",
   "https://ewert.ru/competitions/open-call-dlya-russkoyazychnyh-hudozhnikov-za-rubezhom-galereya-sczenaszena-i-badlon-magazine/": "недоступно из России",
+  "https://ewert.ru/competitions/open-koll-dlya-czifrovyh-hudozhnikov-chto-za-dveryu/": "медиум исключён",
+  "https://ewert.ru/competitions/open-koll-festivalya-intervals-2027/": "медиум исключён",
+  "https://ewert.ru/competitions/open-koll-festivalya-nejroiskusstva-gorizontal/": "медиум исключён",
+  "https://ewert.ru/competitions/open-koll-festivalya-svetovogo-iskusstva-ne-temno/": "медиум исключён",
   "https://ewert.ru/competitions/priyom-zayavok-na-konferencziyu-i-publikacziyu-v-almanahe-fotografiya-izobrazhenie-dokument/": "медиум исключён",
   "https://ewert.ru/competitions/vystavka-mozg-iskusstvo-soznaniya/": "медиум исключён",
   "https://ewert.ru/competitions/zverev-art-prize-vzglyad-interpretacziya-pozicziya-2026-2027/": "медиум исключён",
+  "https://ewert.ru/competitions/zvukovaya-i-vizualnaya-laboratoriya-karta-litorinii/": "медиум исключён",
+  "https://ewert.ru/competitions/zvukovaya-laboratoriya-saundosnova-tretij-sezon/": "медиум исключён",
   "https://resartis.org/open-call/2-weeks-writing-residency-in-july-august/": "медиум исключён",
   "https://resartis.org/open-call/2026-open-call/": "нет приёма заявок",
   "https://resartis.org/open-call/2026-residency-spaces-available/": "нет приёма заявок",
@@ -14345,6 +14530,7 @@
   "https://resartis.org/open-call/art-of-piano-2027/": "медиум исключён",
   "https://resartis.org/open-call/art-residency-for-audiovisual-artists-in-switzerland-festival-schlossmediale-2027/": "медиум исключён",
   "https://resartis.org/open-call/art-residency-in-tbilisi-re-coding-the-living/": "нет приёма заявок",
+  "https://resartis.org/open-call/artist-in-residence-fellowship-program-2027/": "нет приёма заявок",
   "https://resartis.org/open-call/artist-residency-in-the-swedish-high-coast/": "нет приёма заявок",
   "https://resartis.org/open-call/artists-retreat-2026/": "нет приёма заявок",
   "https://resartis.org/open-call/audio-recording-engineer-soundweavings-2027/": "медиум исключён",
@@ -14462,6 +14648,7 @@
   "https://resartis.org/open-call/sim-residency-reykjavik-open-call-2027-2/": "нет приёма заявок",
   "https://resartis.org/open-call/skogshyddan-artist-in-residence-open-call-for-winter-2027/": "нет приёма заявок",
   "https://resartis.org/open-call/slod-skaftfell-x-strondin-walking-residency-2/": "нет приёма заявок",
+  "https://resartis.org/open-call/solitary-retreat-in-the-nevada-desert-5/": "нет приёма заявок",
   "https://resartis.org/open-call/soundweavings-2027-intercultural-music-residency/": "медиум исключён",
   "https://resartis.org/open-call/special-project-residency/": "нет приёма заявок",
   "https://resartis.org/open-call/spring-season-2027-for-creators-of-childrens-and-youth-literature/": "медиум исключён",
