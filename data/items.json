@@ -1953,28 +1953,6 @@
    "title": "Резиденция MaxArt в Перми. 14-й и 15-й сезоны",
    "who": "художники из России и стран СНГ от 21 года"
   },
-  "https://ewert.ru/competitions/shestoj-open-koll-zverevskogo-czentra-dlya-kuratorov": {
-   "apply_url": "https://ewert.ru/competitions/shestoj-open-koll-zverevskogo-czentra-dlya-kuratorov/",
-   "city": "Москва",
-   "contact": "zverevgallery@gmail.com",
-   "country": "Россия",
-   "country_code": "RU",
-   "deadline": "2027-01-15",
-   "first_seen": "2026-12-16",
-   "org": "Зверевский центр свободного искусства",
-   "period": "сезон 2027",
-   "provides": "выставочный зал, помощь с монтажом и анонсами",
-   "region": "Россия и СНГ",
-   "ru_access": "открыт",
-   "ru_note": "московская институция, заявка по email",
-   "source": "ewert.ru",
-   "source_url": "https://ewert.ru/competitions/shestoj-open-koll-zverevskogo-czentra-dlya-kuratorov/",
-   "summary": "Зверевский центр приглашает кураторов предложить выставочный или экспериментальный проект на сезон 2027 года. Нужно прислать анкету и PDF-презентацию проекта. Отобранным предоставляют зал у метро «Бауманская», помощь с монтажом и анонсированием, бюджета на реализацию нет.",
-   "techniques": "без ограничений по медиуму",
-   "theme": "Экспериментальные выставочные проекты без заданной темы",
-   "title": "Шестой опен-колл Зверевского центра для кураторов",
-   "who": "кураторы"
-  },
   "https://ewert.ru/competitions/vtoraya-yarmarka-aktualnogo-iskusstva-ars-sankt-peterburg": {
    "apply_url": "https://ewert.ru/competitions/vtoraya-yarmarka-aktualnogo-iskusstva-ars-sankt-peterburg/",
    "city": "",
@@ -2577,6 +2555,37 @@
    "theme": "Магия и вселенная Гарри Поттера",
    "title": "Open call «Что за дверью?»",
    "who": "цифровые художники"
+  },
+  "https://instagram.com/p/Dg-WpGwtTpV": {
+   "aliases": [
+    "https://ewert.ru/competitions/shestoj-open-koll-zverevskogo-czentra-dlya-kuratorov/",
+    "https://t.me/gdeart/1862",
+    "https://www.instagram.com/p/Dg-WpGwtTpV/"
+   ],
+   "apply_url": "https://www.instagram.com/p/Dg-WpGwtTpV/",
+   "city": "Москва",
+   "contact": "zverevgallery@gmail.com",
+   "country": "Россия",
+   "country_code": "RU",
+   "deadline": "2027-01-15",
+   "first_seen": "2026-12-16",
+   "org": "Зверевский центр свободного искусства",
+   "period": "сезон 2027",
+   "provides": "выставочный зал, помощь с монтажом и анонсами",
+   "region": "Россия и СНГ",
+   "ru_access": "открыт",
+   "ru_note": "московская институция, заявка по email",
+   "source": "ewert.ru + t.me/gdeart",
+   "source_url": "https://ewert.ru/competitions/shestoj-open-koll-zverevskogo-czentra-dlya-kuratorov/",
+   "sources": [
+    "ewert.ru",
+    "t.me/gdeart"
+   ],
+   "summary": "Зверевский центр приглашает кураторов предложить выставочный или экспериментальный проект на сезон 2027 года. Нужно прислать анкету и PDF-презентацию проекта. Отобранным предоставляют зал у метро «Бауманская», помощь с монтажом и анонсированием, бюджета на реализацию нет.",
+   "techniques": "без ограничений по медиуму",
+   "theme": "Экспериментальные выставочные проекты без заданной темы",
+   "title": "Шестой опен-колл Зверевского центра для кураторов",
+   "who": "кураторы"
   },
   "https://instagram.com/p/DgoGglog57k": {
    "apply_url": "https://www.instagram.com/p/DgoGglog57k/",
@@ -15389,6 +15398,7 @@
   "https://vsekonkursy.ru/vserossijskaya-yaklassnaya-olimpiada-po-russkomu-yazyku-2.html": "детский конкурс",
   "https://vsekonkursy.ru/vserossijskij-konkurs-gosudarstvo-eto-my-dlya-shkolnikov.html": "детский конкурс",
   "https://vsekonkursy.ru/vserossijskij-konkurs-polevaya-akademiya-dlya-studentov.html": "не про искусство",
+  "https://vsekonkursy.ru/vserossijskij-konkurs-rodnaya-igrushka-2027.html": "не про искусство",
   "https://vsekonkursy.ru/vserossijskij-konkurs-zelyonyj-zachyot.html": "не про искусство",
   "https://vsekonkursy.ru/vserossijskij-literaturnyj-konkurs-klass-2027.html": "медиум исключён",
   "https://vsekonkursy.ru/yanvarskie-shkoly-letovo.html": "детский конкурс",
