@@ -5746,6 +5746,7 @@
   "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-11": {
    "aliases": [
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-11/",
+    "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-23/",
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-44/",
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-9/"
    ],
@@ -5756,22 +5757,22 @@
    "country_code": "RS",
    "deadline": "",
    "first_seen": "2026-09-03",
-   "org": "PETIT Studio",
+   "org": "PETIT Studio / Res Artis",
    "period": "",
-   "provides": "Студия и проживание",
+   "provides": "Студия и проживание в резиденции",
    "region": "Европа",
    "ru_access": "с оговорками",
-   "ru_note": "нужен выезд и оплата проживания",
+   "ru_note": "нужен выезд, вероятно самофинансируемое участие",
    "source": "resartis.org",
-   "source_url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-9/",
+   "source_url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-23/",
    "sources": [
     "resartis.org"
    ],
-   "summary": "Резиденция PETIT Studio в Белграде принимает художников, дизайнеров, кураторов, авторов и фотографов. Предоставляется студия и проживание в городе. Детали — на странице опен-колла.",
+   "summary": "Резиденция в Белграде для писателей, кураторов, мыслителей, фотографов, художников и дизайнеров. Предоставляется студийное пространство для работы над собственным проектом. Детали программы и сроки указаны в объявлении на Res Artis.",
    "techniques": "Без ограничений по медиуму",
-   "theme": "Студийная резиденция для художников, кураторов и авторов",
+   "theme": "Междисциплинарная студийная резиденция",
    "title": "Belgrade PETIT Studio Residency",
-   "who": "Художники, дизайнеры, кураторы, авторы, фотографы"
+   "who": "Писатели, кураторы, исследователи, фотографы, художники, дизайнеры"
   },
   "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-12": {
    "aliases": [
