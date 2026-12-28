@@ -4984,6 +4984,28 @@
    "title": "Artist in Residence Open Call 2027 — Prisma Estúdio",
    "who": "Художники"
   },
+  "https://resartis.org/open-call/artist-in-residency-2027-atelje-bredgrind": {
+   "apply_url": "https://resartis.org/open-call/artist-in-residency-2027-atelje-bredgrind/",
+   "city": "",
+   "contact": "",
+   "country": "Швеция",
+   "country_code": "SE",
+   "deadline": "",
+   "first_seen": "2026-12-28",
+   "org": "Ateljé Bredgrind",
+   "period": "2027",
+   "provides": "Резиденция, студия",
+   "region": "Европа",
+   "ru_access": "с оговорками",
+   "ru_note": "нужен выезд и виза",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/artist-in-residency-2027-atelje-bredgrind/",
+   "summary": "Открытый приём заявок на резиденцию Ateljé Bredgrind в 2027 году. Подробности условий указаны на странице Res Artis.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Художественная резиденция",
+   "title": "Ateljé Bredgrind Artist Residency 2027",
+   "who": "Художники"
+  },
   "https://resartis.org/open-call/artist-residency-apply-now": {
    "apply_url": "https://resartis.org/open-call/artist-residency-apply-now/",
    "city": "",
@@ -5534,6 +5556,28 @@
    "title": "Back to Basics — Intensive residency program in Finland, Summer 2027",
    "who": "Художники"
   },
+  "https://resartis.org/open-call/belgrade-art-residency": {
+   "apply_url": "https://resartis.org/open-call/belgrade-art-residency/",
+   "city": "Белград",
+   "contact": "",
+   "country": "Сербия",
+   "country_code": "RS",
+   "deadline": "",
+   "first_seen": "2026-12-28",
+   "org": "Belgrade Art Residency",
+   "period": "",
+   "provides": "Студия и проживание",
+   "region": "Европа",
+   "ru_access": "с оговорками",
+   "ru_note": "нужен выезд, вероятна оплата проживания",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/belgrade-art-residency/",
+   "summary": "Открытый приём заявок на резиденцию в Белграде для художников разных направлений. Детали и форма — на странице Res Artis.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Художественная резиденция в Белграде",
+   "title": "Belgrade Art Residency",
+   "who": "Художники"
+  },
   "https://resartis.org/open-call/belgrade-art-studio-residency-25": {
    "aliases": [
     "https://resartis.org/open-call/belgrade-art-studio-residency-14/",
@@ -5746,6 +5790,7 @@
   "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-11": {
    "aliases": [
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-11/",
+    "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-22/",
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-23/",
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-44/",
     "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-9/"
@@ -9740,6 +9785,28 @@
    "techniques": "Без ограничений по медиуму",
    "theme": "Краткосрочная сельская резиденция",
    "title": "Nocefreschissima Rural Short-Stay Programme",
+   "who": "Художники"
+  },
+  "https://resartis.org/open-call/noite-branca-art-culture-connection-part-two-7-13-september-2027": {
+   "apply_url": "https://resartis.org/open-call/noite-branca-art-culture-connection-part-two-7-13-september-2027/",
+   "city": "",
+   "contact": "",
+   "country": "Португалия",
+   "country_code": "PT",
+   "deadline": "",
+   "first_seen": "2026-12-28",
+   "org": "Noite Branca",
+   "period": "2027-09-07 — 2027-09-13",
+   "provides": "Участие в программе резиденции",
+   "region": "Европа",
+   "ru_access": "с оговорками",
+   "ru_note": "нужен выезд и виза",
+   "source": "resartis.org",
+   "source_url": "https://resartis.org/open-call/noite-branca-art-culture-connection-part-two-7-13-september-2027/",
+   "summary": "Краткосрочная резиденция-программа 7–13 сентября 2027 года для художников. Подача заявки через Res Artis.",
+   "techniques": "Без ограничений по медиуму",
+   "theme": "Искусство, культура и связь",
+   "title": "Noite Branca | Art, Culture & Connection | Part Two",
    "who": "Художники"
   },
   "https://resartis.org/open-call/noite-branca-art-culture-part-one-7-sept-13-sept-2027": {
@@ -15542,6 +15609,7 @@
   "https://artdeadline.com/ops/craft-emergency/": "недоступно из России",
   "https://artdeadline.com/ops/decagon-gallery/": "медиум исключён",
   "https://artdeadline.com/ops/decagon/": "медиум исключён",
+  "https://artdeadline.com/ops/dekunu/": "медиум исключён",
   "https://artdeadline.com/ops/desea/": "медиум исключён",
   "https://artdeadline.com/ops/elliott-gallery/": "медиум исключён",
   "https://artdeadline.com/ops/first-street/": "недоступно из России",
@@ -15859,6 +15927,7 @@
   "https://vsekonkursy.ru/konkurs-istoricheskih-fotografij-svyaz-vremyon-togda-i-sejchas.html": "медиум исключён",
   "https://vsekonkursy.ru/konkurs-klassnaya-geografiya-2.html": "детский конкурс",
   "https://vsekonkursy.ru/konkurs-kod-naslediya-sohranyaem-v-kamne-tsifre-slove.html": "медиум исключён",
+  "https://vsekonkursy.ru/konkurs-kompyuternoj-grafiki-i-animatsii-doroge-byt.html": "детский конкурс",
   "https://vsekonkursy.ru/konkurs-kosmicheskaya-mechta.html": "не про искусство",
   "https://vsekonkursy.ru/konkurs-kreativnyh-idej-dlya-rossijskogo-radiobiznesa-kreativ-fm.html": "не про искусство",
   "https://vsekonkursy.ru/konkurs-loewe-foundation-craft-prize-2027.html": "медиум исключён",
